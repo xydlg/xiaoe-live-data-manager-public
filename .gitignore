@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / frontend build
+xiaoe_mvp/frontend/node_modules/
+xiaoe_mvp/frontend/dist/
+
+# MVP runtime data
+xiaoe_mvp/backend/data/
+xiaoe_mvp/logs/
+xiaoe_mvp/output/
+xiaoe_mvp/test-results/
+*.log
+
+# Xiaoe credentials and downloaded exports
+xiaoe_data/config.json
+xiaoe_data/cookie*.txt
+xiaoe_data/downloads/
+xiaoe_data/outputs/
+xiaoe_data/example_live_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local settings, exported data, and backups
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.pem
+*.key
+*.har
+node_modules/
